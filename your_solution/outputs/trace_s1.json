@@ -9,33 +9,40 @@
   {
     "step": 2,
     "agent": "budget",
+    "action": "veto",
+    "summary": "אתונה נפסל: passport: הדרכון של יעל תקף עד 2027-05-20, ונדרש תוקף עד 2027-06-11",
+    "round": 1
+  },
+  {
+    "step": 3,
+    "agent": "budget",
     "action": "propose",
     "summary": "אילת, T-ETH-F1 + T-ETH-R2",
     "round": 1
   },
   {
-    "step": 3,
+    "step": 4,
     "agent": "itinerary",
     "action": "propose",
-    "summary": "לינה ב-H-ETH-1, 18 פעילויות וארוחות, עלות 23030",
-    "round": 1
-  },
-  {
-    "step": 4,
-    "agent": "budget",
-    "action": "approve",
-    "summary": "עלות 23030, בתוך מה שמותר",
+    "summary": "לינה ב-H-ETH-1, 20 פעילויות וארוחות, עלות 22705",
     "round": 1
   },
   {
     "step": 5,
+    "agent": "budget",
+    "action": "approve",
+    "summary": "עלות 22705, בתוך מה שמותר",
+    "round": 1
+  },
+  {
+    "step": 6,
     "agent": "traveler_advocate",
     "action": "approve",
     "summary": "כל המטיילים נבדקו, אין פסילות",
     "round": 1
   },
   {
-    "step": 6,
+    "step": 7,
     "agent": "travel_agent",
     "action": "approve",
     "summary": "כל הסוכנים אישרו. התוכנית מוכנה",

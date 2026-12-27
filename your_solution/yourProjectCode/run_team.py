@@ -35,6 +35,10 @@ def choose_travel(scn, trace, case, tag):
             why = [f"{f['name']}: {b}" for f in facts.values() for b in f["blockers"]]
             trace.add("budget", "veto", tag + "כל היעדים חסומים. " + "; ".join(why), n)
             return None
+        if n == 1 and not want:
+            for f in facts.values():
+                if f["blockers"]:
+                    trace.add("budget", "veto", f"{f['name']} נפסל: " + "; ".join(f["blockers"]), n)
         dest = out.get("destination")
         if out.get("status") != "ok" or dest not in open_ or (want and dest != want):
             bad = [f"היעד {dest} לא מתאים. יעדים אפשריים: {[want] if want else open_}"]

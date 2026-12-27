@@ -9,33 +9,47 @@
   {
     "step": 2,
     "agent": "budget",
-    "action": "propose",
-    "summary": "אילת, T-ETH-F1 + T-ETH-R2",
+    "action": "veto",
+    "summary": "אתונה נפסל: passport: הדרכון של יעל תקף עד 2027-05-20, ונדרש תוקף עד 2027-06-15",
     "round": 1
   },
   {
     "step": 3,
-    "agent": "itinerary",
-    "action": "propose",
-    "summary": "לינה ב-H-ETH-1, H-ETH-3, 16 פעילויות וארוחות, עלות 17485",
+    "agent": "budget",
+    "action": "veto",
+    "summary": "לונדון נפסל: budget: המינימום לקבוצה בלי פעילויות הוא 21305, והתקציב הוא 17500; budget: המינימום האישי של רן הוא 4165, והתקרה היא 3200",
     "round": 1
   },
   {
     "step": 4,
     "agent": "budget",
-    "action": "approve",
-    "summary": "עלות 17485, בתוך מה שמותר",
+    "action": "propose",
+    "summary": "אילת, T-ETH-F1 + T-ETH-R2",
     "round": 1
   },
   {
     "step": 5,
+    "agent": "itinerary",
+    "action": "propose",
+    "summary": "לינה ב-H-ETH-1, H-ETH-3, 14 פעילויות וארוחות, עלות 17305",
+    "round": 1
+  },
+  {
+    "step": 6,
+    "agent": "budget",
+    "action": "approve",
+    "summary": "עלות 17305, בתוך מה שמותר",
+    "round": 1
+  },
+  {
+    "step": 7,
     "agent": "traveler_advocate",
     "action": "approve",
     "summary": "כל המטיילים נבדקו, אין פסילות",
     "round": 1
   },
   {
-    "step": 6,
+    "step": 8,
     "agent": "travel_agent",
     "action": "approve",
     "summary": "כל הסוכנים אישרו. התוכנית מוכנה",

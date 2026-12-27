@@ -37,20 +37,20 @@
           "room_type": "double",
           "traveler_ids": [
             "noa",
-            "yael"
+            "dana"
           ]
         },
         {
           "room_type": "double",
           "traveler_ids": [
-            "dana",
+            "itai",
             "ran"
           ]
         },
         {
           "room_type": "single",
           "traveler_ids": [
-            "itai"
+            "yael"
           ]
         }
       ]
@@ -62,8 +62,8 @@
       "items": [
         {
           "activity_id": "A-ETH-01",
-          "start": "09:30",
-          "end": "12:30",
+          "start": "09:00",
+          "end": "12:00",
           "traveler_ids": [
             "noa",
             "dana",
@@ -74,20 +74,8 @@
         },
         {
           "activity_id": "A-ETH-06",
-          "start": "13:00",
-          "end": "14:30",
-          "traveler_ids": [
-            "noa",
-            "dana",
-            "itai",
-            "ran",
-            "yael"
-          ]
-        },
-        {
-          "activity_id": "A-ETH-08",
-          "start": "15:00",
-          "end": "17:00",
+          "start": "12:30",
+          "end": "14:00",
           "traveler_ids": [
             "noa",
             "dana",
@@ -146,74 +134,9 @@
           ]
         },
         {
-          "activity_id": "A-ETH-04",
-          "start": "17:00",
-          "end": "19:00",
-          "traveler_ids": [
-            "noa",
-            "dana",
-            "itai",
-            "ran",
-            "yael"
-          ]
-        },
-        {
           "activity_id": "A-ETH-06",
-          "start": "19:30",
-          "end": "21:00",
-          "traveler_ids": [
-            "noa",
-            "dana",
-            "itai",
-            "ran",
-            "yael"
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2027-03-23",
-      "items": [
-        {
-          "activity_id": "A-ETH-01",
-          "start": "09:00",
-          "end": "12:00",
-          "traveler_ids": [
-            "noa",
-            "dana",
-            "itai",
-            "ran",
-            "yael"
-          ]
-        },
-        {
-          "activity_id": "A-ETH-06",
-          "start": "12:30",
-          "end": "14:00",
-          "traveler_ids": [
-            "noa",
-            "dana",
-            "itai",
-            "ran",
-            "yael"
-          ]
-        },
-        {
-          "activity_id": "A-ETH-08",
-          "start": "14:30",
-          "end": "16:30",
-          "traveler_ids": [
-            "noa",
-            "dana",
-            "itai",
-            "ran",
-            "yael"
-          ]
-        },
-        {
-          "activity_id": "A-ETH-06",
-          "start": "18:30",
-          "end": "20:00",
+          "start": "18:00",
+          "end": "19:30",
           "traveler_ids": [
             "noa",
             "dana",
@@ -233,7 +156,7 @@
       ]
     },
     {
-      "date": "2027-03-24",
+      "date": "2027-03-23",
       "items": [
         {
           "activity_id": "A-ETH-08",
@@ -286,12 +209,12 @@
       ]
     },
     {
-      "date": "2027-03-25",
+      "date": "2027-03-24",
       "items": [
         {
-          "activity_id": "A-ETH-01",
-          "start": "08:30",
-          "end": "11:30",
+          "activity_id": "A-ETH-06",
+          "start": "12:30",
+          "end": "14:00",
           "traveler_ids": [
             "noa",
             "dana",
@@ -300,6 +223,23 @@
             "yael"
           ]
         },
+        {
+          "activity_id": "A-ETH-06",
+          "start": "19:00",
+          "end": "20:30",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-25",
+      "items": [
         {
           "activity_id": "A-ETH-06",
           "start": "12:00",
@@ -318,47 +258,41 @@
   "tradeoffs": [
     {
       "traveler_id": "noa",
-      "issue": "אין ארוחת ערב ב-2027-03-25 (חל על noa, dana, itai, ran, yael)",
-      "decision": "ביום האחרון רק ארוחת צהריים ב-A-ETH-06 בשעות 12:00-13:30",
-      "reason": "חייבים לסיים לפני 16:00 (יציאה מהמלון), והמסעדה נפתחת לארוחת ערב רק אחרי השעה הזו בפועל"
+      "issue": "אין ארוחת ערב ב-2027-03-25",
+      "decision": "רק ארוחת צהריים (12:00-13:30) ביום האחרון",
+      "reason": "יש לצאת מהמלון עד 16:00, וכל המסעדות נפתחות לפני כן רק לצהריים"
     },
     {
       "traveler_id": "dana",
       "issue": "אין ארוחת ערב ב-2027-03-25",
-      "decision": "ארוחת צהריים בלבד ביום האחרון",
-      "reason": "סיום היום לפני 16:00"
+      "decision": "רק ארוחת צהריים (12:00-13:30) ביום האחרון",
+      "reason": "יש לצאת מהמלון עד 16:00, וכל המסעדות נפתחות לפני כן רק לצהריים"
     },
     {
       "traveler_id": "itai",
       "issue": "אין ארוחת ערב ב-2027-03-25",
-      "decision": "ארוחת צהריים בלבד ביום האחרון",
-      "reason": "סיום היום לפני 16:00"
+      "decision": "רק ארוחת צהריים (12:00-13:30) ביום האחרון",
+      "reason": "יש לצאת מהמלון עד 16:00, וכל המסעדות נפתחות לפני כן רק לצהריים"
     },
     {
       "traveler_id": "ran",
       "issue": "אין ארוחת ערב ב-2027-03-25",
-      "decision": "ארוחת צהריים בלבד ביום האחרון",
-      "reason": "סיום היום לפני 16:00"
+      "decision": "רק ארוחת צהריים (12:00-13:30) ביום האחרון",
+      "reason": "יש לצאת מהמלון עד 16:00, וכל המסעדות נפתחות לפני כן רק לצהריים"
     },
     {
       "traveler_id": "yael",
       "issue": "אין ארוחת ערב ב-2027-03-25",
-      "decision": "ארוחת צהריים בלבד ביום האחרון",
-      "reason": "סיום היום לפני 16:00"
-    },
-    {
-      "traveler_id": "noa",
-      "issue": "טיול הג'יפים A-ETH-02 אינו מסומן כשקט",
-      "decision": "נשאר בתוכנית פעם אחת ב-2027-03-22",
-      "reason": "הוא עונה לרצון 'טבע'. רצון 'שקט' מתממש במלון השקט H-ETH-1 ובשאר הפעילויות (שנורקלינג, ספא, שייט)"
+      "decision": "רק ארוחת צהריים (12:00-13:30) ביום האחרון",
+      "reason": "יש לצאת מהמלון עד 16:00, וכל המסעדות נפתחות לפני כן רק לצהריים"
     }
   ],
   "budget": {
-    "total": 24275,
+    "total": 21625,
     "by_category": {
       "transport": 2800,
       "lodging": 9600,
-      "activities": 11875,
+      "activities": 9225,
       "documents": 0,
       "local_transport": 0
     }
