@@ -1,0 +1,261 @@
+{
+  "lodging": [
+    {
+      "hotel_id": "H-ETH-1",
+      "check_in": "2027-03-11",
+      "check_out": "2027-03-15",
+      "rooms": [
+        {
+          "room_type": "double",
+          "traveler_ids": [
+            "noa",
+            "dana"
+          ]
+        }
+      ]
+    },
+    {
+      "hotel_id": "H-ETH-3",
+      "check_in": "2027-03-11",
+      "check_out": "2027-03-15",
+      "rooms": [
+        {
+          "room_type": "double",
+          "traveler_ids": [
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "room_type": "single",
+          "traveler_ids": [
+            "itai"
+          ]
+        }
+      ]
+    }
+  ],
+  "days": [
+    {
+      "date": "2027-03-11",
+      "items": [
+        {
+          "activity_id": "A-ETH-06",
+          "start": "13:30",
+          "end": "15:00",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-ETH-04",
+          "start": "17:00",
+          "end": "19:00",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-ETH-06",
+          "start": "19:30",
+          "end": "21:00",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-12",
+      "items": [
+        {
+          "activity_id": "A-ETH-02",
+          "start": "08:00",
+          "end": "13:00",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-ETH-06",
+          "start": "13:30",
+          "end": "15:00",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-ETH-09",
+          "start": "19:00",
+          "end": "20:30",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-ETH-07",
+          "start": "20:30",
+          "end": "23:30",
+          "traveler_ids": [
+            "itai"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-13",
+      "items": [
+        {
+          "activity_id": "A-ETH-01",
+          "start": "09:00",
+          "end": "12:00",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-ETH-10",
+          "start": "21:00",
+          "end": "23:30",
+          "traveler_ids": [
+            "itai"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-14",
+      "items": [
+        {
+          "activity_id": "A-ETH-03",
+          "start": "09:00",
+          "end": "11:00",
+          "traveler_ids": [
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-ETH-06",
+          "start": "12:00",
+          "end": "13:30",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-ETH-08",
+          "start": "14:00",
+          "end": "16:00",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-ETH-06",
+          "start": "19:00",
+          "end": "20:30",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-15",
+      "items": [
+        {
+          "activity_id": "A-ETH-01",
+          "start": "08:30",
+          "end": "11:30",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-ETH-06",
+          "start": "12:00",
+          "end": "13:30",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        }
+      ]
+    }
+  ],
+  "tradeoffs": [
+    {
+      "traveler_id": "noa",
+      "issue": "חסרות ארוחת צהריים וארוחת ערב ב-2027-03-13 (שבת) לכל המטיילים: noa, dana, itai, ran, yael",
+      "decision": "לא שובצו ארוחות ב-2027-03-13. ארוחת הבוקר כלולה במלון.",
+      "reason": "אף מסעדה (A-ETH-05, A-ETH-06, A-ETH-09) לא פתוחה בתאריך הזה"
+    },
+    {
+      "traveler_id": "itai",
+      "issue": "חסרה ארוחת ערב ב-2027-03-12 ל-itai",
+      "decision": "itai לא שובץ לארוחת ערב. במקומה שובץ לבר A-ETH-07 בערב, לפי הרצון שלו לחיי לילה.",
+      "reason": "המסעדה הצמחונית היחידה, A-ETH-06, פתוחה ביום שישי רק עד 15:00. המסעדה היחידה שפתוחה בערב, A-ETH-09, לא מתאימה לצמחונים."
+    },
+    {
+      "traveler_id": "noa",
+      "issue": "חסרה ארוחת ערב ב-2027-03-15 לכל המטיילים: noa, dana, itai, ran, yael",
+      "decision": "ביום האחרון שובצה רק ארוחת צהריים (12:00-13:30)",
+      "reason": "חייבים לעזוב את המלון עד 16:00. ארוחת ערב אמיתית לא נכנסת לפני היציאה."
+    },
+    {
+      "traveler_id": "noa",
+      "issue": "הרצון לשקט מתממש רק בחלק מהפעילויות. טיול הג'יפים A-ETH-02 אינו שקט.",
+      "decision": "noa לנה במלון השקט H-ETH-1 ומשתתפת בשייט, בספא ובשנורקלינג, שכולם פעילויות שקטות. הג'יפים נשארו בתוכנית.",
+      "reason": "הג'יפים עונים על הרצון שלה לטבע, ולכן הוחלט לשלב בין שני הרצונות"
+    }
+  ],
+  "summary": "לינה: noa ודנה בחדר זוגי במלון השקט H-ETH-1 (0 מדרגות, מתאים למגבלה של דנה). רן ויעל בחדר זוגי ב-H-ETH-3, ואיתי בחדר יחיד שם. העלות 6,120 ₪ ל-4 לילות. ארוחות: 5,080 ₪. איתי אוכל רק ב-A-ETH-06 הצמחונית. פעילויות: 3,435 ₪. סה\"כ לקבוצה 14,635 ₪ מתוך 15,500 שנותרו. רן: 760 ₪ לינה, 1,060 ₪ ארוחות ו-605 ₪ פעילויות, סה\"כ 2,425 ₪ מתוך 2,800. דנה לא משובצת למקום עם יותר מ-10 מדרגות, ולכן לא נכנסת למצפה התת-ימי (40 מדרגות). הרצונות של נועה: מלון שקט, שנורקלינג פעמיים, ג'יפים, שייט וספא. הרצון של איתי: חיי לילה ב-12.3 וב-13.3, ורק הוא משובץ לחיי לילה. כל הפעילויות בתוך שעות הפתיחה, עם לפחות 30 דקות בין פעילויות, ביום הראשון אחרי 13:30 וביום האחרון עד 16:00."
+}

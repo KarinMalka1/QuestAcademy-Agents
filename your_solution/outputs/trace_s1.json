@@ -1,0 +1,44 @@
+[
+  {
+    "step": 1,
+    "agent": "travel_agent",
+    "action": "propose",
+    "summary": "פותח משימה ומחלק לסוכנים. ראשון: סוכן יעד ותקציב",
+    "round": 1
+  },
+  {
+    "step": 2,
+    "agent": "budget",
+    "action": "propose",
+    "summary": "אילת, T-ETH-F1 + T-ETH-R2",
+    "round": 1
+  },
+  {
+    "step": 3,
+    "agent": "itinerary",
+    "action": "propose",
+    "summary": "לינה ב-H-ETH-1, 18 פעילויות וארוחות, עלות 23030",
+    "round": 1
+  },
+  {
+    "step": 4,
+    "agent": "budget",
+    "action": "approve",
+    "summary": "עלות 23030, בתוך מה שמותר",
+    "round": 1
+  },
+  {
+    "step": 5,
+    "agent": "traveler_advocate",
+    "action": "approve",
+    "summary": "כל המטיילים נבדקו, אין פסילות",
+    "round": 1
+  },
+  {
+    "step": 6,
+    "agent": "travel_agent",
+    "action": "approve",
+    "summary": "כל הסוכנים אישרו. התוכנית מוכנה",
+    "round": 1
+  }
+]
