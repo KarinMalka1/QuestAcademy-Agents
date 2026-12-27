@@ -2,6 +2,8 @@
 
 We built a team of four agents that plans a trip for five people with different wishes and constraints: a Travel Agent who manages the team, a Destination & Budget agent, a Lodging & Itinerary agent, and a Traveler Advocate who reviews the plan and may veto it. When there is no solution, the team stops and presents alternatives to Noa.
 
+**[See the team, the plans and every run step on the project page](https://karinmalka1.github.io/QuestAcademy-Agents/)**
+
 The model chooses and explains its reasoning, and the code calculates costs and checks the hard constraints. The tool and model:
 
 ```text
