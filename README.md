@@ -1,4 +1,6 @@
-# A team of agents for planning a group trip
+# TripSquad AI
+
+A team of AI agents for planning a group trip.
 
 We built a team of four agents that plans a trip for five people with different wishes and constraints: a Travel Agent who manages the team, a Destination & Budget agent, a Lodging & Itinerary agent, and a Traveler Advocate who reviews the plan and may veto it. When there is no solution, the team stops and presents alternatives to Noa.
 
