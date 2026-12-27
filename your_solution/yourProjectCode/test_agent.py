@@ -1,4 +1,4 @@
-"""בדיקה בודדת לסוכן. שימוש: python3 test_agent.py budget | itinerary | traveler_advocate | all"""
+"""Single-agent test. Usage: python3 test_agent.py budget | itinerary | traveler_advocate | all"""
 import json
 import sys
 

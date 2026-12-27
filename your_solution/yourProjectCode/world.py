@@ -1,4 +1,3 @@
-"""עובדות ובדיקות בקוד. המודל בוחר, והקוד מחשב ובודק."""
 import copy
 import datetime as dt
 import sys
@@ -7,7 +6,7 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parents[2]
 KIT = REPO / "instructions_and_data"
 sys.path.insert(0, str(KIT / "selfValidationTool"))
-import validate as V  # noqa: E402  הכללים הרשמיים של האתגר, כדי שלא יהיו שתי גרסאות
+import validate as V  # noqa: E402
 
 W = V.World(str(KIT / "data"))
 MEALS = {"lunch": ("12:00", "16:00"), "dinner": ("18:00", "22:00")}
@@ -31,7 +30,6 @@ def people(scn, ids=None):
 
 
 def _rooms(group):
-    """כל החלוקות של הקבוצה לחדרים של אדם אחד או שניים."""
     if not group:
         yield []
         return
@@ -44,7 +42,6 @@ def _rooms(group):
 
 
 def cheapest_lodging(scn, dest, ids=None):
-    """(מחיר מינימלי לקבוצה, מחיר מינימלי לכל מטייל) לכל הלילות, לפי מגבלת המדרגות."""
     nights = len(dates(scn)) - 1
     group, personal = None, {}
     for split in _rooms(people(scn, ids)):
@@ -75,7 +72,6 @@ def windows(scn, dest, outbound, ret):
 
 
 def destination_facts(scn, relax=(), ids=None):
-    """לכל יעד: חסמים, מסמכים, מחיר מינימלי וכל שילובי התחבורה."""
     days, group = dates(scn), people(scn, ids)
     start, end = days[0], days[-1]
     result = []
@@ -128,7 +124,6 @@ def destination_facts(scn, relax=(), ids=None):
 
 
 def relax_options(scn):
-    """אילו יעדים נפתחים כשמשחררים אילוץ אחד. מחיר המינימום הוא בלי פעילויות וארוחות."""
     everyone = [t["id"] for t in scn["travelers"]]
     closed = {f["destination"] for f in destination_facts(scn) if f["blockers"]}
     tries = [((k,), everyone) for k in ("passport", "budget", "abroad_only")]
@@ -145,7 +140,6 @@ def relax_options(scn):
 
 
 def city_facts(scn, dest):
-    """מלונות ופעילויות של היעד, עם שעות הפתיחה בפועל לכל תאריך."""
     acts = []
     for a in W.acts.values():
         if a["city"] != dest:
@@ -158,7 +152,6 @@ def city_facts(scn, dest):
 
 
 def limits(scn, dest, transport, ids=None):
-    """מה נשאר ללינה ולפעילויות אחרי תחבורה ואגרות."""
     pick = {W.transport[t["transport_id"]]["direction"]: t["transport_id"] for t in transport}
     for f in destination_facts(scn, relax=("budget", "passport", "abroad_only"), ids=ids):
         if f["destination"] == dest:
@@ -170,7 +163,6 @@ def limits(scn, dest, transport, ids=None):
 
 
 def check(scn, plan, relax=()):
-    """מחשב עלות ובודק את כל האילוצים הקשיחים. מחזיר (ממצאים, עלויות)."""
     p = copy.deepcopy(plan)
     p["_relax"] = list(relax)
     p.setdefault("budget", {})
@@ -180,7 +172,6 @@ def check(scn, plan, relax=()):
 
 
 def with_total(scn, plan):
-    """ממלא את התקציב לפי החישוב בקוד."""
     p = copy.deepcopy(plan)
     _, cost = check(scn, p)
     if cost:
@@ -189,7 +180,6 @@ def with_total(scn, plan):
 
 
 def missing_meals(scn, plan):
-    """ארוחות שלא תוכננו, והאם הייתה מסעדה מתאימה פתוחה."""
     at, leave = windows(scn, plan["destination"],
                         *[next(t["transport_id"] for t in plan["transport"]
                                if W.transport[t["transport_id"]]["direction"] == k)

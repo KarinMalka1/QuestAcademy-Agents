@@ -31,14 +31,14 @@
     "step": 5,
     "agent": "itinerary",
     "action": "propose",
-    "summary": "חלופה (passport, ATH): לינה ב-H-ATH-2, H-ATH-3, 20 פעילויות וארוחות, עלות 16975",
+    "summary": "חלופה (passport, ATH): לינה ב-H-ATH-2, H-ATH-3, 20 פעילויות וארוחות, עלות 16915",
     "round": 1
   },
   {
     "step": 6,
     "agent": "budget",
     "action": "approve",
-    "summary": "חלופה (passport, ATH): עלות 16975, בתוך מה שמותר",
+    "summary": "חלופה (passport, ATH): עלות 16915, בתוך מה שמותר",
     "round": 1
   },
   {
@@ -59,7 +59,7 @@
     "step": 9,
     "agent": "itinerary",
     "action": "propose",
-    "summary": "חלופה (budget, LON): לינה ב-H-LON-3, 14 פעילויות וארוחות, עלות 26685",
+    "summary": "חלופה (budget, LON): לינה ב-H-LON-3, 13 פעילויות וארוחות, עלות 26685",
     "round": 1
   },
   {
@@ -72,71 +72,43 @@
   {
     "step": 11,
     "agent": "traveler_advocate",
-    "action": "veto",
-    "summary": "חלופה (budget, LON): ביום רביעי, 2027-03-10, המוזיאון הבריטי שובץ ל-14:30-17:30. המוזיאון פתוח באותו יום רק עד 17:00, ולכן חצי השעה האחרונה של הביקור היא אחרי הסגירה.",
+    "action": "approve",
+    "summary": "חלופה (budget, LON): כל המטיילים נבדקו, אין פסילות",
     "round": 1
   },
   {
     "step": 12,
-    "agent": "travel_agent",
-    "action": "revise",
-    "summary": "חלופה (budget, LON): מחזיר לסוכן לינה ומסלול 1 פסילות לתיקון",
-    "round": 2
+    "agent": "budget",
+    "action": "propose",
+    "summary": "חלופה (abroad_only, ETH): אילת, T-ETH-F1 + T-ETH-R2",
+    "round": 1
   },
   {
     "step": 13,
     "agent": "itinerary",
-    "action": "revise",
-    "summary": "חלופה (budget, LON): לינה ב-H-LON-3, 14 פעילויות וארוחות, עלות 26685",
-    "round": 2
+    "action": "propose",
+    "summary": "חלופה (abroad_only, ETH): לינה ב-H-ETH-1, H-ETH-3, 14 פעילויות וארוחות, עלות 16445",
+    "round": 1
   },
   {
     "step": 14,
     "agent": "budget",
     "action": "approve",
-    "summary": "חלופה (budget, LON): עלות 26685, בתוך מה שמותר",
-    "round": 2
+    "summary": "חלופה (abroad_only, ETH): עלות 16445, בתוך מה שמותר",
+    "round": 1
   },
   {
     "step": 15,
     "agent": "traveler_advocate",
     "action": "approve",
-    "summary": "חלופה (budget, LON): כל המטיילים נבדקו, אין פסילות",
-    "round": 2
+    "summary": "חלופה (abroad_only, ETH): כל המטיילים נבדקו, אין פסילות",
+    "round": 1
   },
   {
     "step": 16,
-    "agent": "budget",
-    "action": "propose",
-    "summary": "חלופה (everyone_travels, ATH): אתונה, T-ATH-F1 + T-ATH-R2",
-    "round": 1
-  },
-  {
-    "step": 17,
-    "agent": "itinerary",
-    "action": "propose",
-    "summary": "חלופה (everyone_travels, ATH): לינה ב-H-ATH-2, H-ATH-3, 22 פעילויות וארוחות, עלות 16430",
-    "round": 1
-  },
-  {
-    "step": 18,
-    "agent": "budget",
-    "action": "approve",
-    "summary": "חלופה (everyone_travels, ATH): עלות 16430, בתוך מה שמותר",
-    "round": 1
-  },
-  {
-    "step": 19,
-    "agent": "traveler_advocate",
-    "action": "approve",
-    "summary": "חלופה (everyone_travels, ATH): כל המטיילים נבדקו, אין פסילות",
-    "round": 1
-  },
-  {
-    "step": 20,
     "agent": "travel_agent",
     "action": "escalate",
-    "summary": "שאלה לנועה: נועה, אי אפשר לעמוד בכל הדרישות יחד. איזו מהאפשרויות הבאות את מעדיפה? (א) אתונה עם כל חמשת המטיילים, ב-16,975 ש\"ח. כאן מוותרים על דרישת תוקף הדרכון: הדרכון של יעל פג ב-20 במאי 2027, לפני התאריך הנדרש (11 ביוני 2027). (ב) לונדון עם כל חמשת המטיילים, ב-26,685 ש\"ח. כאן מוותרים על התקציב: זה 9,685 ש\"ח מעל 17,000 ש\"ח שההנהלה אישרה. (ג) אתונה בלי יעל, כלומר את, דנה, איתי ורן, ב-16,430 ש\"ח. כאן מוותרים על הדרישה שכולם יגיעו.",
+    "summary": "שאלה לנועה: נועה, אף יעד לא עומד בכל הדרישות. בכל אחת משלוש האפשרויות כל חמשת המטיילים נוסעים, 7–11 במרץ 2027. איזו מהן את מעדיפה? (1) אתונה, 16,915 ש\"ח, בתוך התקציב. האפשרות הזו קיימת רק אם יעל תחדש את הדרכון שלה לפני היציאה ב-7 במרץ 2027. בלי חידוש היא לא תוכל להיכנס. (2) לונדון, 26,685 ש\"ח. זה 9,685 ש\"ח מעל התקציב, ולכן צריך שההנהלה תגדיל את התקציב. (3) אילת, 16,445 ש\"ח, בתוך התקציב. כאן מוותרים על הדרישה שהטיול יהיה בחו\"ל, ולכן צריך את אישור ההנהלה.",
     "round": 1
   }
 ]

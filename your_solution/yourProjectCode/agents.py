@@ -1,4 +1,3 @@
-"""הפעלת סוכן יחיד דרך Claude Code, בלי כלים ובלי גישה לקבצים."""
 import json
 import os
 import re
@@ -16,7 +15,6 @@ KEYS = {"budget": {"status", "destination", "transport", "documents", "rejected"
 
 
 def prompt_of(name):
-    """ההוראות נקראות מתוך agent.md, כך שמה שמוגש הוא מה שרץ."""
     path = TRAVEL if name == "travel_agent" else AGENTS / name / "agent.md"
     text = path.read_text(encoding="utf-8")
     body = text.split("<!-- prompt:start -->")[1].split("<!-- prompt:end -->")[0]
@@ -53,7 +51,6 @@ def ask(prompt):
         raise SystemExit("לא נמצאה הפקודה claude. מתקינים את Claude Code ומתחברים אליו.")
     cmd = [exe, "-p", "--output-format", "json", "--model", os.environ.get("TRIP_MODEL", "opus"),
            "--tools", "", "--strict-mcp-config", "--no-session-persistence"]
-    # תיקייה ריקה: הסוכן רואה רק את מה שנשלח אליו
     with tempfile.TemporaryDirectory() as empty:
         r = subprocess.run(cmd, input=prompt, capture_output=True, text=True, encoding="utf-8",
                            cwd=empty, timeout=900)
@@ -68,7 +65,6 @@ def ask(prompt):
 
 
 def run(name, data, facts=None, keys=None):
-    """facts ו-keys נמסרים רק לסוכן הנסיעות. לשאר הם נקבעים לפי שם הסוכן."""
     facts = facts_for(name, data) if facts is None else facts
     keys = keys or KEYS[name]
     prompt = "\n\n".join([
@@ -77,7 +73,7 @@ def run(name, data, facts=None, keys=None):
         "## עובדות שחושבו בקוד מחבילת הנתונים\n" + json.dumps(facts, ensure_ascii=False),
         "החזר אובייקט JSON אחד בלבד, בלי טקסט לפניו או אחריו."])
     error = ""
-    for _ in range(2):  # ניסיון חוזר אחד, רק על פורמט שבור
+    for _ in range(2):
         reply = ask(prompt + error)
         try:
             out = parse(reply)

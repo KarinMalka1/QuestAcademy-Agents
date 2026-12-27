@@ -1,4 +1,4 @@
-"""סוכן הנסיעות: מנהל את הצוות. שימוש: python3 run_team.py s1 | s2 | s3 | s4 | all"""
+"""Travel Agent: manages the team. Usage: python3 run_team.py s1 | s2 | s3 | s4 | all"""
 import json
 import sys
 
@@ -21,7 +21,6 @@ class Trace(list):
 
 
 def choose_travel(scn, trace, case, tag):
-    """יעד ותחבורה. בחירה שלא עוברת את בדיקת הקוד חוזרת לתיקון."""
     data = {"scenario_id": scn["scenario_id"], **case}
     want = data.pop("destination", None)
     if want:
@@ -75,7 +74,6 @@ def malformed(out):
 
 
 def build(scn, trace, case=None, tag=""):
-    """מציע, בודק ומתקן עד 3 סבבים. מחזיר (תוכנית מאושרת או None, האם היה יעד, פסילות פתוחות)."""
     case = case or {}
     relax = case.get("relax", [])
     base = choose_travel(scn, trace, case, tag)
@@ -121,7 +119,7 @@ def build(scn, trace, case=None, tag=""):
         view = agents.run("traveler_advocate", ask)
         issues = view["issues"] if view["verdict"] == "veto" else []
         hard = [f for f in fails if f not in money]
-        if hard and not issues:  # ממצא של הקוד גובר על אישור של המודל
+        if hard and not issues:
             issues = [{"rule": "code", "problem": f, "fix": "לתקן לפי הממצא"} for f in hard]
         if view["verdict"] == "veto" and not issues:
             issues = [{"rule": "judgement", "problem": view["summary"], "fix": "לתקן לפי ההסבר"}]
@@ -140,7 +138,6 @@ def build(scn, trace, case=None, tag=""):
 
 
 def ask_noa(scn, trace, reasons):
-    """אין פתרון: בונה לפחות שתי חלופות מלאות ומנסח שאלה אחת לנועה."""
     options = world.relax_options(scn)
     trace.add("travel_agent", "escalate", "אין תוכנית שעומדת בכל האילוצים. מכין חלופות לנועה")
     out = agents.run("travel_agent", {"mode": "choose_options", "scenario_id": scn["scenario_id"]},
@@ -167,7 +164,7 @@ def ask_noa(scn, trace, reasons):
     short = [{"relaxes": a["relaxes"], "destination": a["destination"],
               "traveler_ids": a.get("traveler_ids", "כולם"), "total": a["budget"]["total"]} for a in alternatives]
     say = agents.run("travel_agent", {"mode": "ask_noa", "scenario_id": scn["scenario_id"]},
-                     {"story": scn["story"], "group_budget_ils": scn["group_budget_ils"],
+                     {"story": scn["story"], "trip": scn["trip"], "group_budget_ils": scn["group_budget_ils"],
                       "travelers": scn["travelers"], "reasons": reasons, "alternatives": short},
                      {"violated_constraints", "question_for_human"})
     trace.add("travel_agent", "escalate", "שאלה לנועה: " + say["question_for_human"])
